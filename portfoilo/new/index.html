@@ -1,885 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101827">
-  <title>Thushara VS | Python Developer</title>
+
+  <title>Thushara VS | Python Full Stack Developer</title>
   <meta name="description" content="Portfolio of Thushara VS, Python and Django Developer from Kerala, India.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 
-  <style>
 
-    :root {
-      --paper: #101827;
-      --ink: #eef4ff;
-      --muted: #9eacc2;
-      --line: #2b3a52;
-      --blue: #5b8cff;
-      --lime: #52e0d0;
-      --white: #19263a;
-      --coral: #ff8b72;
-      --mono: 'IBM Plex Mono', monospace;
-      --display: 'Outfit', sans-serif;
-      --body: 'Plus Jakarta Sans', sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--body);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button {
-      font: inherit;
-    }
-
-    .wrap {
-      width: min(1160px, 90%);
-      margin: auto;
-    }
-
-    /* NAVIGATION */
-
-    .topbar {
-      height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid var(--line);
-      position: sticky;
-      top: 0;
-      background: rgba(16, 24, 39, .94);
-      backdrop-filter: blur(14px);
-      z-index: 50;
-    }
-
-    .brand {
-      font: 700 20px var(--display);
-      letter-spacing: -1px;
-    }
-
-    .brand span {
-      color: var(--lime);
-    }
-
-    .nav {
-      display: flex;
-      gap: 30px;
-      align-items: center;
-    }
-
-    .nav a {
-      font-size: 12px;
-      font-weight: 800;
-      letter-spacing: .04em;
-      color: #bac8dc;
-      transition: .2s;
-    }
-
-    .nav a:hover {
-      color: var(--lime);
-    }
-
-    .nav .nav-cta {
-      background: var(--blue);
-      color: white;
-      padding: 11px 17px;
-      border-radius: 3px;
-    }
-
-    .nav .nav-cta:hover {
-      background: var(--lime);
-      color: #101827;
-    }
-
-    .menu {
-      display: none;
-      border: 0;
-      background: none;
-      font-size: 22px;
-      color: var(--ink);
-    }
-
-    /* HERO SECTION */
-
-    .hero {
-      padding: 92px 0 78px;
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 60px;
-      align-items: center;
-      min-height: 620px;
-    }
-
-    .eyebrow {
-      font: 500 11px var(--mono);
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      color: var(--lime);
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 25px;
-    }
-
-    .eyebrow:before {
-      content: "";
-      width: 34px;
-      height: 1px;
-      background: var(--lime);
-    }
-
-    h1 {
-      font: 700 clamp(54px, 7.5vw, 100px)/.98 var(--display);
-      letter-spacing: -.075em;
-      max-width: 750px;
-    }
-
-    h1 .outline {
-      color: transparent;
-      -webkit-text-stroke: 1.5px var(--lime);
-    }
-
-    .hero-copy {
-      font-size: 15px;
-      color: #bac8dc;
-      max-width: 510px;
-      margin: 27px 0 30px;
-      line-height: 1.9;
-    }
-
-    .actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      padding: 14px 20px;
-      font-size: 12px;
-      font-weight: 800;
-      border: 1px solid var(--ink);
-      transition: .25s;
-      border-radius: 3px;
-    }
-
-    .btn.primary {
-      background: var(--blue);
-      border-color: var(--blue);
-      color: white;
-    }
-
-    .btn.primary:hover {
-      background: var(--lime);
-      border-color: var(--lime);
-      color: #101827;
-      transform: translateY(-3px);
-    }
-
-    .btn.secondary:hover {
-      background: var(--lime);
-      color: #101827;
-      border-color: var(--lime);
-      transform: translateY(-3px);
-    }
-
-    /* PROFILE IMAGE */
-
-    .hero-visual {
-      position: relative;
-      max-width: 390px;
-      justify-self: end;
-      width: 100%;
-    }
-
-    .photo-frame {
-      height: 440px;
-      background: #1b2b43;
-      position: relative;
-      overflow: hidden;
-      border-radius: 3px;
-    }
-
-    .photo-frame:before {
-      content: "";
-      position: absolute;
-      inset: 14px;
-      border: 1px solid rgba(82, 224, 208, .35);
-      z-index: 2;
-      pointer-events: none;
-    }
-
-    .photo-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 30%;
-      filter: grayscale(100%);
-      transition: filter .5s, transform .7s;
-    }
-
-    .photo-frame:hover img {
-      filter: grayscale(0);
-      transform: scale(1.04);
-    }
-
-    .photo-placeholder {
-      height: 100%;
-      display: grid;
-      place-items: center;
-      color: var(--muted);
-      font: 500 12px var(--mono);
-      text-align: center;
-      padding: 25px;
-    }
-
-    .photo-placeholder i {
-      font-size: 70px;
-      display: block;
-      margin-bottom: 15px;
-    }
-
-    .side-note {
-      position: absolute;
-      right: -27px;
-      bottom: 30px;
-      background: var(--lime);
-      color: #101827;
-      padding: 16px 20px;
-      font: 500 11px var(--mono);
-      line-height: 1.7;
-      box-shadow: 8px 8px 0 var(--blue);
-    }
-
-    .hero-index {
-      position: absolute;
-      left: -34px;
-      top: 24px;
-      writing-mode: vertical-rl;
-      font: 11px var(--mono);
-      letter-spacing: .15em;
-      color: var(--muted);
-    }
-
-    /* MOVING TICKER */
-
-    .ticker {
-      background: #1b2b43;
-      color: var(--ink);
-      overflow: hidden;
-      padding: 15px 0;
-      white-space: nowrap;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .ticker-track {
-      display: inline-flex;
-      gap: 35px;
-      align-items: center;
-      animation: marquee 28s linear infinite;
-      font: 500 12px var(--mono);
-      letter-spacing: .13em;
-      text-transform: uppercase;
-    }
-
-    .ticker-track span {
-      color: var(--coral);
-      font-size: 18px;
-    }
-
-    @keyframes marquee {
-      to {
-        transform: translateX(-50%);
-      }
-    }
-
-    /* COMMON SECTION */
-
-    section {
-      padding: 105px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 25px;
-      margin-bottom: 48px;
-    }
-
-    .section-no {
-      font: 11px var(--mono);
-      color: var(--lime);
-      letter-spacing: .12em;
-      margin-bottom: 14px;
-    }
-
-    h2 {
-      font: 700 clamp(38px, 5vw, 60px)/1.05 var(--display);
-      letter-spacing: -.06em;
-    }
-
-    .section-intro {
-      max-width: 360px;
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.9;
-    }
-
-    /* ABOUT */
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 75px;
-    }
-
-    .about-big {
-      font: 600 clamp(23px, 3vw, 34px)/1.35 var(--display);
-      letter-spacing: -.04em;
-    }
-
-    .about-big em {
-      font-style: normal;
-      color: var(--lime);
-    }
-
-    .about-text {
-      color: #bac8dc;
-      font-size: 14px;
-      line-height: 2;
-    }
-
-    .facts {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-top: 34px;
-    }
-
-    .fact {
-      border-top: 1px solid var(--line);
-      padding-top: 15px;
-    }
-
-    .fact strong {
-      font: 700 24px var(--display);
-      display: block;
-      color: var(--coral);
-    }
-
-    .fact small {
-      font: 10px var(--mono);
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: .08em;
-    }
-
-    /* SKILLS */
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
-    }
-
-    .skill {
-      border: 1px solid var(--line);
-      padding: 23px 20px;
-      min-height: 130px;
-      transition: .25s;
-      background: rgba(255,255,255,.035);
-    }
-
-    .skill:hover {
-      background: #243a59;
-      border-color: var(--lime);
-      transform: translateY(-5px);
-      box-shadow: 0 12px 30px rgba(0,0,0,.2);
-    }
-
-    .skill i {
-      font-size: 19px;
-      color: var(--coral);
-      margin-bottom: 22px;
-    }
-
-    .skill h3 {
-      font: 600 15px var(--display);
-    }
-
-    .skill p {
-      font-size: 11px;
-      color: var(--muted);
-      margin-top: 4px;
-    }
-
-    /* EXPERIENCE */
-
-    .timeline {
-      border-top: 1px solid var(--line);
-    }
-
-    .timeline-item {
-      display: grid;
-      grid-template-columns: 190px 1fr 30px;
-      gap: 30px;
-      padding: 29px 0;
-      border-bottom: 1px solid var(--line);
-      align-items: start;
-    }
-
-    .date {
-      font: 11px var(--mono);
-      color: var(--lime);
-      padding-top: 5px;
-    }
-
-    .timeline-item h3 {
-      font: 700 21px var(--display);
-      letter-spacing: -.03em;
-    }
-
-    .timeline-item h4 {
-      font-size: 12px;
-      color: var(--muted);
-      margin: 5px 0 12px;
-      font-weight: 700;
-    }
-
-    .timeline-item p {
-      font-size: 13px;
-      color: #bac8dc;
-      max-width: 680px;
-      line-height: 1.85;
-    }
-
-    .timeline-item .arrow {
-      color: var(--coral);
-      font-size: 18px;
-    }
-
-    /* PROJECTS */
-
-    .project-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-    }
-
-    .project {
-      background: #19263a;
-      border: 1px solid var(--line);
-      padding: 30px;
-      min-height: 310px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-      transition: .3s;
-    }
-
-    .project:hover {
-      background: #243a59;
-      border-color: var(--lime);
-      transform: translateY(-5px);
-      box-shadow: 0 15px 35px rgba(0,0,0,.2);
-    }
-
-    .project-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .project-tag {
-      font: 10px var(--mono);
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      color: #bac8dc;
-    }
-
-    .project-icon {
-      width: 44px;
-      height: 44px;
-      background: #263a58;
-      color: var(--lime);
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      font-size: 17px;
-    }
-
-    .project-icon i {
-      color: var(--lime);
-    }
-
-    .project h3 {
-      font: 700 34px var(--display);
-      letter-spacing: -.06em;
-      margin: 30px 0 10px;
-    }
-
-    .project p {
-      font-size: 13px;
-      color: #bac8dc;
-      max-width: 430px;
-      line-height: 1.8;
-    }
-
-    .stack {
-      display: flex;
-      gap: 7px;
-      flex-wrap: wrap;
-      margin-top: 20px;
-    }
-
-    .stack span {
-      font: 10px var(--mono);
-      padding: 6px 9px;
-      border: 1px solid rgba(238,244,255,.22);
-      border-radius: 2px;
-    }
-
-    .project-link {
-      display: inline-flex;
-      gap: 10px;
-      align-items: center;
-      font-size: 11px;
-      font-weight: 800;
-      margin-top: 23px;
-      color: var(--lime);
-    }
-
-    /* EDUCATION */
-
-    .edu-card {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
-    }
-
-    .edu {
-      padding: 28px;
-      border: 1px solid var(--line);
-      background: rgba(255,255,255,.035);
-      transition: .3s;
-    }
-
-    .edu:hover {
-      border-color: var(--lime);
-      transform: translateY(-4px);
-    }
-
-    .edu .label {
-      font: 10px var(--mono);
-      color: var(--coral);
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    .edu h3 {
-      font: 700 22px var(--display);
-      margin: 16px 0 7px;
-      letter-spacing: -.04em;
-    }
-
-    .edu p {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    /* CONTACT */
-
-    .contact {
-      background: linear-gradient(130deg, #3157a4, #174b59);
-      color: #f4f8ff;
-      border: 0;
-    }
-
-    .contact .section-no,
-    .contact .section-intro {
-      color: rgba(255,255,255,.75);
-    }
-
-    .contact h2 {
-      font-size: clamp(45px, 7vw, 84px);
-      max-width: 800px;
-    }
-
-    .contact-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 30px;
-      margin-top: 45px;
-    }
-
-    .contact-mail {
-      font: 600 clamp(18px, 3vw, 30px) var(--display);
-      border-bottom: 1px solid rgba(255,255,255,.5);
-      padding-bottom: 8px;
-    }
-
-    .socials {
-      display: flex;
-      gap: 10px;
-    }
-
-    .socials a {
-      width: 43px;
-      height: 43px;
-      border: 1px solid rgba(255,255,255,.4);
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      transition: .2s;
-    }
-
-    .socials a i {
-      color: var(--coral);
-    }
-
-    .socials a:hover {
-      background: var(--lime);
-      color: #101827;
-      border-color: var(--lime);
-    }
-
-    .socials a:hover i {
-      color: #101827;
-    }
-
-    /* FOOTER */
-
-    footer {
-      padding: 24px 0;
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
-      color: var(--muted);
-      font: 10px var(--mono);
-      letter-spacing: .05em;
-    }
-
-    /* SCROLL ANIMATION */
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity .7s ease, transform .7s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* TABLET */
-
-    @media(max-width:800px) {
-
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 45px;
-        padding-top: 70px;
-      }
-
-      .hero-visual {
-        justify-self: center;
-        width: min(390px, 85%);
-      }
-
-      .hero-index {
-        left: -24px;
-      }
-
-      .about-grid {
-        gap: 35px;
-      }
-
-      .skills-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .timeline-item {
-        grid-template-columns: 130px 1fr 20px;
-        gap: 18px;
-      }
-    }
-
-    /* MOBILE */
-
-    @media(max-width:600px) {
-
-      .topbar {
-        height: 66px;
-      }
-
-      .menu {
-        display: block;
-      }
-
-      .nav {
-        display: none;
-        position: absolute;
-        top: 65px;
-        left: 0;
-        right: 0;
-        background: #19263a;
-        padding: 22px 5%;
-        border-bottom: 1px solid var(--line);
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-      }
-
-      .nav.open {
-        display: flex;
-      }
-
-      .hero {
-        padding: 65px 0 55px;
-        min-height: auto;
-      }
-
-      h1 {
-        font-size: 58px;
-      }
-
-      .photo-frame {
-        height: 370px;
-      }
-
-      .side-note {
-        right: -12px;
-      }
-
-      .section-head {
-        display: block;
-      }
-
-      .section-intro {
-        margin-top: 18px;
-      }
-
-      .about-grid,
-      .project-grid,
-      .edu-card {
-        grid-template-columns: 1fr;
-      }
-
-      .facts {
-        gap: 8px;
-      }
-
-      .fact strong {
-        font-size: 20px;
-      }
-
-      .timeline-item {
-        grid-template-columns: 1fr 20px;
-        gap: 8px;
-      }
-
-      .timeline-item .date {
-        grid-column: 1/-1;
-      }
-
-      .timeline-item .arrow {
-        grid-column: 2;
-        grid-row: 2;
-      }
-
-      .skills-grid {
-        gap: 9px;
-      }
-
-      .skill {
-        padding: 18px;
-        min-height: 115px;
-      }
-
-      .project {
-        min-height: 290px;
-        padding: 24px;
-      }
-
-      section {
-        padding: 75px 0;
-      }
-
-      .contact-row {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .contact-mail {
-        font-size: 20px;
-      }
-
-      footer {
-        flex-direction: column;
-      }
-    }
-
-    /* REDUCED MOTION */
-
-    @media(prefers-reduced-motion:reduce) {
-
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto!important;
-        animation: none!important;
-        transition: none!important;
-      }
-
-      .reveal {
-        opacity: 1;
-        transform: none;
-      }
-    }
-
-  </style>
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
+  <!-- NAVBAR -->
 
-  <header class="topbar wrap">
-
+  <header class="topbar">
     <a class="brand" href="#home">THUSHARA<span>.</span>VS</a>
 
     <button class="menu" id="menuBtn" aria-label="Toggle navigation">
@@ -894,7 +41,6 @@
       <a href="#education">EDUCATION</a>
       <a class="nav-cta" href="#contact">LET'S TALK ↗</a>
     </nav>
-
   </header>
 
   <main>
@@ -903,10 +49,15 @@
 
     <div class="wrap hero" id="home">
 
-      <div class="hero-content reveal">
+      <div class="hero-content reveal-left">
 
         <div class="eyebrow">
-          PYTHON DEVELOPER · KERALA, INDIA
+          PYTHON FULL STACK DEVELOPER · KERALA, INDIA
+        </div>
+
+        <div class="opportunity-badge">
+          <span class="status-dot"></span>
+          OPEN TO OPPORTUNITIES
         </div>
 
         <h1>
@@ -916,13 +67,12 @@
         </h1>
 
         <p class="hero-copy">
-          I'm Thushara VS — an aspiring Python Full Stack Developer
+          I'm <strong>Thushara VS</strong> — an aspiring Python Full Stack Developer
           focused on building clean, reliable backend applications
           with Python, Django and REST APIs.
         </p>
 
         <div class="actions">
-
           <a class="btn primary" href="cv.pdf" download>
             DOWNLOAD CV
             <i class="fa-solid fa-arrow-down"></i>
@@ -932,22 +82,17 @@
             EXPLORE PROJECTS
             <i class="fa-solid fa-arrow-right"></i>
           </a>
-
         </div>
 
       </div>
 
-      <div class="hero-visual reveal">
+      <div class="hero-visual reveal-right">
 
-        <span class="hero-index">
-          PORTFOLIO / 2026
-        </span>
+        <span class="hero-index">THUSHARA V S </span>
 
         <div class="photo-frame">
-
-          <img src="profile.jpg"
-               alt="Thushara VS"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <img src="profile.jpg" alt="Thushara VS"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
 
           <div class="photo-placeholder" style="display:none">
             <div>
@@ -956,7 +101,6 @@
               Save it as profile.jpg
             </div>
           </div>
-
         </div>
 
         <div class="side-note">
@@ -971,196 +115,273 @@
     <!-- TICKER -->
 
     <div class="ticker">
-
       <div class="ticker-track">
-        <span>✳</span> PYTHON
-        <span>✳</span> DJANGO REST FRAMEWORK
-        <span>✳</span> MYSQL
-        <span>✳</span> API DEVELOPMENT
-        <span>✳</span> PROBLEM SOLVING
-        <span>✳</span> PYTHON
-        <span>✳</span> DJANGO REST FRAMEWORK
-        <span>✳</span> MYSQL
-        <span>✳</span> API DEVELOPMENT
-        <span>✳</span> PROBLEM SOLVING
-      </div>
+        <span>✦</span> PYTHON
+        <span>✦</span> DJANGO
+        <span>✦</span> DJANGO REST FRAMEWORK
+        <span>✦</span> REST API DEVELOPMENT
+        <span>✦</span> MYSQL
+        <span>✦</span> HTML5 & CSS3
+        <span>✦</span> JAVASCRIPT
+        <span>✦</span> BOOTSTRAP
+        <span>✦</span> REACT.JS
+        <span>✦</span> TAILWIND CSS
+        <span>✦</span> GIT & GITHUB
+        <span>✦</span> POSTMAN
+        <span>✦</span> PROBLEM SOLVING
 
+        <span>✦</span> PYTHON
+        <span>✦</span> DJANGO
+        <span>✦</span> DJANGO REST FRAMEWORK
+        <span>✦</span> REST API DEVELOPMENT
+        <span>✦</span> MYSQL
+        <span>✦</span> HTML5 & CSS3
+        <span>✦</span> JAVASCRIPT
+        <span>✦</span> BOOTSTRAP
+        <span>✦</span> REACT.JS
+        <span>✦</span> TAILWIND CSS
+        <span>✦</span> GIT & GITHUB
+        <span>✦</span> POSTMAN
+        <span>✦</span> PROBLEM SOLVING
+      </div>
     </div>
 
     <!-- ABOUT -->
 
     <section id="about">
-
       <div class="wrap">
 
         <div class="section-head reveal">
-
           <div>
             <div class="section-no">01 / ABOUT</div>
             <h2>A little about<br>what I do.</h2>
           </div>
 
           <p class="section-intro">
-            Curious by nature. Developer by direction.
-            Always learning, building and improving.
+            A little introduction to my background,
+            interests and journey as a developer.
           </p>
-
         </div>
 
-        <div class="about-grid reveal">
+        <div class="about-grid">
 
-          <p class="about-big">
-            I turn ideas into
-            <em>functional applications</em>
-            through thoughtful code and a problem-solving mindset.
-          </p>
+          <div class="reveal-left">
 
-          <div>
-
-            <p class="about-text">
-              I am a Diploma Computer Engineering graduate currently
-              pursuing Python Full Stack Development at Luminar Technolab.
-              I enjoy working with Python and Django to create backend
-              systems, REST APIs and database-driven applications.
-              I am looking for an opportunity to contribute, learn from
-              experienced developers and grow as a software developer.
+            <p class="about-big">
+              I turn ideas into
+              <em>functional applications</em>
+              through thoughtful code and a problem-solving mindset.
             </p>
+
+            <div class="about-name">
+              <span>GET TO KNOW ME</span>
+              <h3>THUSHARA <em>VS.</em></h3>
+              <p>Python Django Developer</p>
+            </div>
+
+            <div class="about-image">
+              <img src="profile1.jpg" alt="Thushara VS profile photo">
+            </div>
+
+          </div>
+
+          <div class="reveal-right">
+
+            <div class="about-intro-box">
+              <p class="about-text">
+                I am a Diploma Computer Engineering graduate currently
+                pursuing Python Full Stack Development at Luminar Technolab.
+                I enjoy working with Python and Django to create backend
+                systems, REST APIs and database-driven applications.
+                I am looking for an opportunity to contribute, learn from
+                experienced developers and grow as a software developer.
+              </p>
+            </div>
+
+            <div class="about-quote">
+              <i class="fa-solid fa-quote-left"></i>
+              Curious by nature. Developer by direction.
+              Always learning, building and improving.
+            </div>
+
+            <div class="about-info-grid">
+
+              <div class="about-info reveal">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <small>LOCATION</small>
+                  <h4>Thrissur, Kerala</h4>
+                </div>
+              </div>
+
+              <div class="about-info reveal">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                  <small>SPECIALIZATION</small>
+                  <h4>Python & Django</h4>
+                </div>
+              </div>
+
+              <div class="about-info reveal">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <div>
+                  <small>EDUCATION</small>
+                  <h4>Diploma in Computer Engineering</h4>
+                </div>
+              </div>
+
+              <div class="about-info reveal">
+                <i class="fa-solid fa-bullseye"></i>
+                <div>
+                  <small>CAREER GOAL</small>
+                  <h4>Python Developer</h4>
+                </div>
+              </div>
+
+            </div>
 
             <div class="facts">
 
               <div class="fact">
-                <strong>02+</strong>
-                <small>Internship experiences</small>
-              </div>
-
-              <div class="fact">
                 <strong>03</strong>
-                <small>Core projects</small>
+                <small>Experiences</small>
               </div>
 
               <div class="fact">
-                <strong>2026</strong>
-                <small>Graduation year</small>
+                <strong>06</strong>
+                <small>Projects</small>
+              </div>
+
+              <div class="fact">
+                <strong>∞</strong>
+                <small>Ideas to Build</small>
               </div>
 
             </div>
 
           </div>
-
         </div>
-
       </div>
-
     </section>
 
     <!-- SKILLS -->
 
     <section id="skills">
-
       <div class="wrap">
 
         <div class="section-head reveal">
-
           <div>
             <div class="section-no">02 / TOOLKIT</div>
             <h2>Skills & tools.</h2>
           </div>
 
           <p class="section-intro">
-            Technologies I use and continue to strengthen through
-            practice and project work.
+            Technologies I use and continue to strengthen
+            through practice and project work.
           </p>
-
         </div>
 
         <div class="skills-grid">
 
           <article class="skill reveal">
-            <i class="fa-brands fa-python"></i>
-            <h3>Python</h3>
-            <p>Core programming · OOP</p>
+            <div class="skill-icon">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Backend Development</h3>
+              <div class="skill-tags">
+                <span>Python</span>
+                <span>Django</span>
+                <span>DRF</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
           </article>
 
           <article class="skill reveal">
-            <i class="fa-solid fa-server"></i>
-            <h3>Django</h3>
-            <p>Backend development</p>
+            <div class="skill-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Frontend Development</h3>
+              <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Bootstrap 5</span>
+                <span>React.js</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </div>
           </article>
 
           <article class="skill reveal">
-            <i class="fa-solid fa-code"></i>
-            <h3>Django REST</h3>
-            <p>REST API development</p>
+            <div class="skill-icon">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Database</h3>
+              <div class="skill-tags">
+                <span>MySQL</span>
+                <span>SQLite</span>
+                <span>SQL</span>
+                <span>Django ORM</span>
+              </div>
+            </div>
           </article>
 
           <article class="skill reveal">
-            <i class="fa-solid fa-database"></i>
-            <h3>MySQL</h3>
-            <p>Queries · Database design</p>
-          </article>
-
-          <article class="skill reveal">
-            <i class="fa-brands fa-html5"></i>
-            <h3>HTML & CSS</h3>
-            <p>Responsive interfaces</p>
-          </article>
-
-          <article class="skill reveal">
-            <i class="fa-brands fa-js"></i>
-            <h3>JavaScript</h3>
-            <p>Frontend fundamentals</p>
-          </article>
-
-          <article class="skill reveal">
-            <i class="fa-brands fa-react"></i>
-            <h3>React</h3>
-            <p>Frontend fundamentals</p>
-          </article>
-
-          <article class="skill reveal">
-            <i class="fa-brands fa-git-alt"></i>
-            <h3>Git & GitHub</h3>
-            <p>Version control</p>
+            <div class="skill-icon">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <div class="skill-content">
+              <h3>Tools & Workflow</h3>
+              <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Postman</span>
+                <span>API Testing</span>
+                <span>Debugging</span>
+              </div>
+            </div>
           </article>
 
         </div>
 
-      </div>
+        <div class="skill-note reveal">
+          <strong>Development concepts:</strong>
+          CRUD Operations · Token Authentication ·
+          Role-based Permissions · Database Operations
+        </div>
 
+      </div>
     </section>
 
-    <!-- EXPERIENCE -->
+    <!-- EXPERIENCE & TRAINING -->
 
     <section id="experience">
-
       <div class="wrap">
 
         <div class="section-head reveal">
-
           <div>
             <div class="section-no">03 / EXPERIENCE</div>
-            <h2>Where I've<br>been learning.</h2>
+            <h2>Experience &<br>Training.</h2>
           </div>
 
           <p class="section-intro">
-            Hands-on training and internship experience that helped me
-            connect concepts with real development work.
+            Training and internship experiences that helped
+            me connect concepts with real development work.
           </p>
-
         </div>
 
         <div class="timeline">
 
           <article class="timeline-item reveal">
-
-            <div class="date">
-              JUN 2026 — PRESENT
-            </div>
-
+            <div class="date">JUN 2026 — PRESENT</div>
             <div>
-              <h3>Python Full Stack Development Trainee</h3>
-              <h4>Luminar Technolab · Professional Training</h4>
-
+              <h3>Python Full Stack Development Training</h3>
+              <h4>Luminar Technolab</h4>
               <p>
                 Six-month training focused on Python, Django,
                 Django REST Framework, React, HTML, CSS,
@@ -1168,21 +389,13 @@
                 and project development.
               </p>
             </div>
-
-            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
           </article>
 
           <article class="timeline-item reveal">
-
-            <div class="date">
-              MAY 2025 — JUN 2025
-            </div>
-
+            <div class="date">MAY 2025 — JUN 2025</div>
             <div>
               <h3>Python Full Stack Developer Intern</h3>
               <h4>Grapesgenix Technical Solutions Pvt. Ltd.</h4>
-
               <p>
                 Worked on an Online Assignment Submission System
                 using Python and Django, contributing to backend
@@ -1190,45 +403,30 @@
                 application features.
               </p>
             </div>
-
-            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
           </article>
 
           <article class="timeline-item reveal">
-
-            <div class="date">
-              MAY 2024 — JUN 2024
-            </div>
-
+            <div class="date">MAY 2024 — JUN 2024</div>
             <div>
               <h3>Web Developer Intern</h3>
               <h4>Star Innovations</h4>
-
               <p>
                 Gained introductory practical experience creating
                 web pages and working with HTML and CSS fundamentals.
               </p>
             </div>
-
-            <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
-
           </article>
 
         </div>
-
       </div>
-
     </section>
 
     <!-- PROJECTS -->
 
     <section id="projects">
-
       <div class="wrap">
 
         <div class="section-head reveal">
-
           <div>
             <div class="section-no">04 / SELECTED WORK</div>
             <h2>Projects in focus.</h2>
@@ -1238,25 +436,17 @@
             A selection of backend-focused projects built to practise
             API design, authentication and database operations.
           </p>
-
         </div>
 
         <div class="project-grid">
 
           <article class="project reveal">
-
             <div>
-
               <div class="project-top">
-
-                <span class="project-tag">
-                  01 / STUDENT PLATFORM
-                </span>
-
+                <span class="project-tag">01 / STUDENT PLATFORM</span>
                 <span class="project-icon">
                   <i class="fa-solid fa-graduation-cap"></i>
                 </span>
-
               </div>
 
               <h3>CodePilot</h3>
@@ -1267,42 +457,31 @@
                 student profiles and assessment workflows.
               </p>
 
-              <div class="stack">
-                <span>Python</span>
-                <span>Django</span>
-                <span>DRF</span>
-                <span>MySQL</span>
-                <span>JWT</span>
+              <div class="stack-area">
+                <div class="stack">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>DRF</span>
+                  <span>MySQL</span>
+                  <span>JWT</span>
+                </div>
               </div>
-
             </div>
 
-            <a class="project-link"
-               href="https://github.com/thusharashaju21-droid/Code_Pilot"
-               target="_blank"
-               rel="noopener">
-
+            <a class="project-link" href="https://github.com/thusharashaju21-droid/Code_Pilot" target="_blank"
+              rel="noopener noreferrer">
               VIEW ON GITHUB
               <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
             </a>
-
           </article>
 
           <article class="project reveal">
-
             <div>
-
               <div class="project-top">
-
-                <span class="project-tag">
-                  02 / FINANCE API
-                </span>
-
+                <span class="project-tag">02 / FINANCE API</span>
                 <span class="project-icon">
                   <i class="fa-solid fa-wallet"></i>
                 </span>
-
               </div>
 
               <h3>Spending Expense</h3>
@@ -1313,148 +492,155 @@
                 and delete their own expense records.
               </p>
 
-              <div class="stack">
-                <span>Python</span>
-                <span>Django</span>
-                <span>DRF</span>
-                <span>Authentication</span>
-                <span>CRUD</span>
+              <div class="stack-area">
+                <div class="stack">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>DRF</span>
+                  <span>Authentication</span>
+                  <span>CRUD</span>
+                </div>
               </div>
-
             </div>
 
-            <a class="project-link"
-               href="https://github.com/thusharashaju21-droid/spendingexpenses"
-               target="_blank"
-               rel="noopener">
-
+            <a class="project-link" href="https://github.com/thusharashaju21-droid/spendingexpenses" target="_blank"
+              rel="noopener noreferrer">
               VIEW ON GITHUB
               <i class="fa-solid fa-arrow-up-right-from-square"></i>
-
             </a>
+          </article>
 
+          <article class="project reveal">
+            <div>
+              <div class="project-top">
+                <span class="project-tag">03 / LEARNING PLATFORM</span>
+                <span class="project-icon">
+                  <i class="fa-solid fa-book-open"></i>
+                </span>
+              </div>
+
+              <h3>Learning LMS</h3>
+
+              <p>
+                A Learning Management System backend with trainer
+                and student accounts, course and lesson management,
+                and enrollment functionality.
+              </p>
+
+              <div class="stack-area">
+                <div class="stack">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>DRF</span>
+                  <span>Token Auth</span>
+                  <span>SQLite</span>
+                </div>
+              </div>
+            </div>
+
+            <a class="project-link" href="https://github.com/thusharashaju21-droid/learning_lms" target="_blank"
+              rel="noopener noreferrer">
+              VIEW ON GITHUB
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
           </article>
 
         </div>
-
       </div>
-
     </section>
 
     <!-- EDUCATION -->
 
     <section id="education">
-
       <div class="wrap">
 
         <div class="section-head reveal">
-
           <div>
             <div class="section-no">05 / EDUCATION</div>
             <h2>Learning is<br>the foundation.</h2>
           </div>
 
           <p class="section-intro">
-            Academic background and continued professional development.
+            My academic background.
           </p>
-
         </div>
 
         <div class="edu-card">
-
           <article class="edu reveal">
 
-            <div class="label">
-              2023 — 2026
-            </div>
 
             <h3>Diploma in Computer Engineering</h3>
 
-            <p>
-              Nirmala Institute of Technology, Chalakudy
-            </p>
+            <p>Nirmala Institute of Technology, Chalakudy</p>
 
-          </article>
+            <div class="edu-details">
 
-          <article class="edu reveal">
+              <div class="edu-detail">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Computer Science</span>
+              </div>
 
-            <div class="label">
-              2026 · 6-Month Program
+              <div class="edu-detail">
+                <i class="fa-regular fa-calendar"></i>
+                <span>Duration: 2023–2026</span>
+              </div>
+
+              <div class="edu-detail">
+                <i class="fa-solid fa-award"></i>
+                <span>Grade: 7.5</span>
+              </div>
+
             </div>
 
-            <h3>Python Full Stack Development</h3>
-
-            <p>
-              Luminar Technolab · Professional Training
-            </p>
-
           </article>
-
         </div>
 
       </div>
-
     </section>
 
     <!-- CONTACT -->
 
     <section class="contact" id="contact">
-
       <div class="wrap">
 
-        <div class="section-no">
-          06 / CONTACT
-        </div>
+        <div class="section-no">06 / CONTACT</div>
 
         <h2 class="reveal">
-          Have a project<br>
-          or opportunity?
+          Let's build<br>
+          something meaningful.
         </h2>
+
+        <p class="section-intro">
+          Open to Python / Django developer opportunities,
+          internships and collaborations.
+        </p>
 
         <div class="contact-row">
 
-          <a class="contact-mail"
-             href="mailto:thusharashaju21@gmail.com">
-
+          <a class="contact-mail" href="mailto:thusharashaju21@gmail.com">
             thusharashaju21@gmail.com ↗
-
           </a>
 
           <div class="socials">
 
-            <a href="https://github.com/thusharashaju21-droid"
-               target="_blank"
-               rel="noopener"
-               aria-label="GitHub">
-
+            <a href="https://github.com/thusharashaju21-droid" target="_blank" rel="noopener noreferrer"
+              aria-label="GitHub">
               <i class="fa-brands fa-github"></i>
-
             </a>
 
-            <a href="https://www.linkedin.com/in/thushara-vs-/"
-               target="_blank"
-               rel="noopener"
-               aria-label="LinkedIn">
-
+            <a href="https://www.linkedin.com/in/thushara-vs-/" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn">
               <i class="fa-brands fa-linkedin-in"></i>
-
             </a>
 
-            <a href="https://www.instagram.com/thushara.shaju/"
-               target="_blank"
-               rel="noopener"
-               aria-label="Instagram">
-
+            <a href="https://www.instagram.com/thushara.shaju/" target="_blank" rel="noopener noreferrer"
+              aria-label="Instagram">
               <i class="fa-brands fa-instagram"></i>
-
             </a>
 
           </div>
-
         </div>
-
       </div>
-
     </section>
 
   </main>
@@ -1462,78 +648,14 @@
   <!-- FOOTER -->
 
   <footer class="wrap">
-
     <span>© 2026 THUSHARA VS</span>
-
     <span>DESIGNED & BUILT WITH PURPOSE</span>
-
     <a href="#home">BACK TO TOP ↑</a>
-
   </footer>
 
-  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
 
-  <script>
-
-    const menuBtn = document.getElementById('menuBtn');
-
-    const nav = document.getElementById('nav');
-
-    menuBtn.addEventListener('click', () => {
-
-      nav.classList.toggle('open');
-
-      menuBtn.innerHTML = nav.classList.contains('open')
-        ? '<i class="fa-solid fa-xmark"></i>'
-        : '<i class="fa-solid fa-bars"></i>';
-
-    });
-
-    nav.querySelectorAll('a').forEach(a => {
-
-      a.addEventListener('click', () => {
-
-        nav.classList.remove('open');
-
-        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
-
-      });
-
-    });
-
-    // Scroll reveal animation
-
-    const observer = new IntersectionObserver(
-
-      entries => {
-
-        entries.forEach(entry => {
-
-          if (entry.isIntersecting) {
-
-            entry.target.classList.add('visible');
-
-            observer.unobserve(entry.target);
-
-          }
-
-        });
-
-      },
-
-      {
-        threshold: .12
-      }
-
-    );
-
-    document.querySelectorAll('.reveal').forEach(el => {
-
-      observer.observe(el);
-
-    });
-
-  </script>
 
 </body>
+
 </html>
