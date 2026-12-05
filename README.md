@@ -110,14 +110,17 @@ Luminar Technolab
 `2026 – Present`
 
 ---
-
 ## 📊 GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=thusharashaju21-droid&show_icons=true&theme=merko&hide_border=true&title_color=8A9A5B&icon_color=8A9A5B">
+<img src="https://github-stats-extended.vercel.app/api?username=thusharashaju21-droid&show_icons=true&hide_border=true&bg_color=ffffff&title_color=556B2F&icon_color=C79A35&text_color=172B3A" width="48%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thusharashaju21-droid&layout=compact&theme=merko&hide_border=true">
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=thusharashaju21-droid&layout=compact&hide_border=true&bg_color=ffffff&title_color=556B2F&text_color=172B3A" width="48%" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=thusharashaju21-droid&theme=default&hide_border=true&ring=C79A35&fire=C79A35&currStreakLabel=556B2F" width="75%" />
 
 </div>
 
