@@ -113,4 +113,31 @@ document.querySelectorAll(".stack-area").forEach(stackArea => {
     });
 
 });
+document.addEventListener("DOMContentLoaded", () => {
+
+    const animateElements = document.querySelectorAll(
+        ".reveal, .reveal-left, .reveal-right, .edu-card"
+    );
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            } else {
+                entry.target.classList.remove("show");
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    animateElements.forEach((element) => {
+        observer.observe(element);
+    });
+
+});
 

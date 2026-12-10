@@ -2197,34 +2197,114 @@
       font-size: 21px;
     }
 
+    /* PROJECTS */
+
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      align-items: stretch;
+    }
+
+    .project {
+      min-width: 0;
+      min-height: 350px;
+      padding: 18px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      transition: .4s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .project::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      background: rgba(214, 182, 63, .05);
+      right: -100px;
+      bottom: -100px;
+      transition: .5s;
+      pointer-events: none;
+    }
+
+    .project:hover::after {
+      transform: scale(2);
+    }
+
+    .project:hover {
+      background: #243b59;
+      border-color: var(--gold);
+      transform: translateY(-8px);
+    }
+
+    .project-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .project-tag {
+      color: #bdc9da;
+      font: 10px var(--mono);
+      letter-spacing: .1em;
+    }
+
+    .project-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #263d5d;
+      color: var(--gold);
+      font-size: 18px;
+      transition: .5s;
+    }
+
+    .project:hover .project-icon {
+      transform: rotateY(360deg);
+      background: var(--gold);
+      color: #101827;
+    }
+
+    .project h3 {
+      margin: 22px 0 10px;
+      font: 700 21px var(--heading);
+    }
+
+    .project p {
+      max-width: 450px;
+      color: #bdc9da;
+      font-size: 12px;
+      line-height: 1.6;
+    }
 
     /* PROJECTS */
 
     .project-grid {
       grid-template-columns: 1fr;
-      gap: 18px;
+      gap: 15px;
     }
 
     .project {
       min-height: 320px;
-      padding: 24px;
+      padding: 20px;
     }
 
     .project h3 {
-      font-size: 28px;
+      font-size: 21px;
     }
 
-    .project p {
-      font-size: 12px;
+    .project-tag {
+      font-size: 10px;
     }
-
-    .stack {
-      overflow-x: auto;
-      max-width: 100%;
-    }
-
-
-
 
     /* CONTACT */
 
@@ -2473,3 +2553,235 @@
     border-color: var(--gold-light);
     transform: translateY(-5px);
   }
+
+
+  /* =================================
+   PROJECT CARDS - ANIMATED DESIGN
+================================= */
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+  }
+
+  .project {
+    min-width: 0;
+    min-height: 365px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--panel);
+    transition: transform .4s ease,
+      border-color .4s ease,
+      box-shadow .4s ease;
+  }
+
+  .project::before {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    top: -100px;
+    right: -100px;
+    border-radius: 50%;
+    background: rgba(214, 182, 63, .10);
+    transition: transform .5s ease;
+    pointer-events: none;
+  }
+
+  .project:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .22);
+  }
+
+  .project:hover::before {
+    transform: scale(2.2);
+  }
+
+  .project-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .project-tag {
+    font-size: 10px;
+    letter-spacing: .12em;
+    color: var(--muted);
+  }
+
+  .project-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: rgba(214, 182, 63, .13);
+    border: 1px solid rgba(214, 182, 63, .3);
+    color: var(--gold);
+    font-size: 20px;
+    transition: transform .5s ease,
+      background .4s ease,
+      color .4s ease;
+  }
+
+  .project:hover .project-icon {
+    transform: rotateY(360deg) scale(1.08);
+    background: var(--gold);
+    color: #101827;
+  }
+
+  .project h3 {
+    margin: 25px 0 12px;
+    font-family: var(--heading);
+    font-size: 23px;
+    transition: color .3s ease;
+  }
+
+  .project:hover h3 {
+    color: var(--gold);
+  }
+
+  .project p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 16px;
+  }
+
+  .stack span {
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 10px;
+    color: var(--gold-light);
+    background: rgba(214, 182, 63, .09);
+    border: 1px solid rgba(214, 182, 63, .2);
+    transition: .3s ease;
+  }
+
+  .project:hover .stack span {
+    border-color: rgba(214, 182, 63, .45);
+  }
+
+  .project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    width: fit-content;
+    margin-top: 25px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-decoration: none;
+    transition: gap .3s ease, color .3s ease;
+  }
+
+  .project-link:hover {
+    gap: 15px;
+    color: var(--gold-light);
+  }
+
+  .project-link i {
+    font-size: 12px;
+  }
+
+
+  /* =================================
+   FOOTER - GOLD DESIGN
+================================= */
+
+  /* FOOTER - GOLD BACKGROUND */
+/* FULL WIDTH GOLD FOOTER */
+
+footer {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 28px clamp(20px, 8vw, 140px);
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    background: var(--gold);
+    border-radius: 0;
+}
+
+footer span,
+footer a {
+    color: #101827;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-decoration: none;
+}
+
+footer a {
+    transition: .3s ease;
+}
+
+footer a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 16px;
+    }
+}
+  /* =================================
+   RESPONSIVE PROJECTS
+================================= */
+
+  @media (max-width: 900px) {
+    .project-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .project-grid {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .project {
+      min-height: 340px;
+      padding: 21px;
+    }
+
+    .project h3 {
+      font-size: 21px;
+    }
+
+    footer {
+      flex-direction: column;
+      text-align: center;
+      gap: 12px;
+    }
+  }
+  
