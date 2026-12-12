@@ -4,61 +4,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101827">
+
+  <meta name="description" content="Thushara VS — Python Full Stack Developer portfolio. Django, REST APIs and React.">
 
   <title>Thushara VS | Python Full Stack Developer</title>
-  <meta name="description" content="Portfolio of Thushara VS, Python and Django Developer from Kerala, India.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
     rel="stylesheet">
 
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
 
+  <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
-  <!-- NAVBAR -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-  <header class="topbar">
+  <!-- NAVBAR -->
+  <header class="site-header">
+
     <a class="brand" href="#home">THUSHARA<span>.</span>VS</a>
 
-    <button class="menu" id="menuBtn" aria-label="Toggle navigation">
-      <i class="fa-solid fa-bars"></i>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
     </button>
 
-    <nav class="nav" id="nav">
-      <a href="#about">ABOUT</a>
-      <a href="#skills">SKILLS</a>
-      <a href="#experience">EXPERIENCE</a>
-      <a href="#projects">PROJECTS</a>
-      <a href="#education">EDUCATION</a>
-      <a class="nav-cta" href="#contact">LET'S TALK ↗</a>
+    <nav class="nav-links">
+      <a href="#home" class="nav-link active">HOME</a>
+      <a href="#about" class="nav-link">ABOUT</a>
+      <a href="#skills" class="nav-link">SKILLS</a>
+      <a href="#experience" class="nav-link">EXPERIENCE</a>
+      <a href="#projects" class="nav-link">PROJECTS</a>
+      <a href="#education" class="nav-link">EDUCATION</a>
+      <a href="#contact" class="nav-link nav-cta">LET'S TALK <span>↗</span></a>
     </nav>
+
   </header>
+
 
   <main>
 
     <!-- HERO -->
+    <section class="hero section-shell" id="home">
 
-    <div class="wrap hero" id="home">
-
-      <div class="hero-content reveal-left">
-
-        <div class="eyebrow">
-          PYTHON FULL STACK DEVELOPER · KERALA, INDIA
-        </div>
+      <div class="hero-copy reveal">
 
         <div class="opportunity-badge">
           <span class="status-dot"></span>
           OPEN TO OPPORTUNITIES
+          <i></i>
+          THRISSUR, INDIA
         </div>
+
+        <p class="hero-kicker">HELLO, I'M THUSHARA VS</p>
 
         <h1>
           Building<br>
@@ -66,260 +73,319 @@
           behind ideas.
         </h1>
 
-        <p class="hero-copy">
-          I'm <strong>Thushara VS</strong> — an aspiring Python Full Stack Developer
-          focused on building clean, reliable backend applications
-          with Python, Django and REST APIs.
+        <p class="hero-description">
+          I'm an aspiring <strong>Python Full Stack Developer</strong>
+          focused on Python, Django and REST APIs. I enjoy building
+          practical web applications with clean code, reliable backend
+          logic and thoughtful user experiences.
         </p>
 
-        <div class="actions">
-          <a class="btn primary" href="cv.pdf" download>
-            VIEW RESUME
-            <i class="fa-solid fa-arrow-down"></i>
+        <div class="typing-line">
+          <span class="typing-label">CURRENTLY WORKING WITH</span>
+          <span class="typed-word"></span>
+          <span class="cursor">|</span>
+        </div>
+
+        <div class="hero-actions">
+
+          <a class="button button-primary" href="#projects">
+            Explore my work <span>↗</span>
           </a>
 
-          <a class="btn secondary" href="#projects">
-            EXPLORE PROJECTS
-            <i class="fa-solid fa-arrow-right"></i>
+          <a class="button button-ghost" href="cv.pdf">
+            View Resume <span>↗</span>
           </a>
+
         </div>
+
 
       </div>
 
-      <div class="hero-visual reveal-right">
 
-        <span class="hero-index">THUSHARA V S </span>
+      <div class="hero-visual reveal">
 
-        <div class="photo-frame">
-          <img src="profile.jpg" alt="Thushara VS"
-            onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="visual-orbit orbit-a"></div>
+        <div class="visual-orbit orbit-b"></div>
 
-          <div class="photo-placeholder" style="display:none">
-            <div>
-              <i class="fa-regular fa-image"></i>
-              ADD YOUR PHOTO<br>
-              Save it as profile.jpg
+        <div class="portrait-frame">
+
+          <div class="photo-frame">
+
+            <img src="profile.jpg" alt="Thushara VS" class="hero-photo"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+
+            <div class="photo-placeholder" style="display:none">
+              <div>
+                <i class="fa-regular fa-image"></i>
+                ADD YOUR PHOTO<br>
+                Save it as profile.jpg
+              </div>
             </div>
+
           </div>
+
+          <div class="portrait-bottom">
+            <span>PYTHON DEVELOPER</span>
+            <span>KERALA, IN</span>
+          </div>
+
         </div>
 
-        <div class="side-note">
-          CURRENTLY LEARNING<br>
-          PYTHON · DJANGO · REACT
+        <div class="floating-chip chip-code">
+          <span class="chip-icon">&lt;/&gt;</span>
+          <span>
+            <b>Clean code</b>
+            <small>Built with care</small>
+          </span>
         </div>
+
+        <div class="floating-chip chip-api">
+          <span class="chip-icon">✳</span>
+          <span>
+            <b>API focused</b>
+            <small>Django · DRF</small>
+          </span>
+        </div>
+
+        <div class="hero-index">01 — INTRODUCTION</div>
 
       </div>
 
-    </div>
-
-    <!-- TICKER -->
-
-    <div class="ticker">
-      <div class="ticker-track">
-        <span>✦</span> PYTHON
-        <span>✦</span> DJANGO
-        <span>✦</span> DJANGO REST FRAMEWORK
-        <span>✦</span> REST API DEVELOPMENT
-        <span>✦</span> MYSQL
-        <span>✦</span> HTML5 & CSS3
-        <span>✦</span> JAVASCRIPT
-        <span>✦</span> BOOTSTRAP
-        <span>✦</span> REACT.JS
-        <span>✦</span> TAILWIND CSS
-        <span>✦</span> GIT & GITHUB
-        <span>✦</span> POSTMAN
-        <span>✦</span> PROBLEM SOLVING
-
-        <span>✦</span> PYTHON
-        <span>✦</span> DJANGO
-        <span>✦</span> DJANGO REST FRAMEWORK
-        <span>✦</span> REST API DEVELOPMENT
-        <span>✦</span> MYSQL
-        <span>✦</span> HTML5 & CSS3
-        <span>✦</span> JAVASCRIPT
-        <span>✦</span> BOOTSTRAP
-        <span>✦</span> REACT.JS
-        <span>✦</span> TAILWIND CSS
-        <span>✦</span> GIT & GITHUB
-        <span>✦</span> POSTMAN
-        <span>✦</span> PROBLEM SOLVING
-      </div>
-    </div>
-
-    <!-- ABOUT -->
-
-    <section id="about">
-      <div class="wrap">
-
-        <div class="section-head reveal">
-          <div>
-            <div class="section-no">01 / ABOUT</div>
-            <h2>A little about<br>what I do.</h2>
-          </div>
-
-          <p class="section-intro">
-            A little introduction to my background,
-            interests and journey as a developer.
-          </p>
-        </div>
-
-        <div class="about-grid">
-
-          <div class="reveal-left">
-
-            <p class="about-big">
-              I turn ideas into
-              <em>functional applications</em>
-              through thoughtful code and a problem-solving mindset.
-            </p>
-
-            <div class="about-profile">
-
-              <div class="about-image">
-                <img src="profile1.jpg" alt="Thushara VS profile photo">
-              </div>
-
-              <div class="about-name">
-                <span>HELLO, I'M</span>
-                <h3>Thushara <em>VS.</em></h3>
-                <p>Python Full Stack Developer</p>
-              </div>
-
-            </div>
-
-
-
-          </div>
-
-          <div class="reveal-right">
-
-            <div class="about-intro-box">
-              <p class="about-text">
-                I am a Diploma Computer Engineering graduate currently
-                pursuing Python Full Stack Development at Luminar Technolab.
-                I enjoy working with Python and Django to create backend
-                systems, REST APIs and database-driven applications.
-                I am looking for an opportunity to contribute, learn from
-                experienced developers and grow as a software developer.
-              </p>
-            </div>
-
-
-
-            <div class="about-info-grid">
-
-              <div class="about-info reveal">
-                <i class="fa-solid fa-location-dot"></i>
-                <div>
-                  <small>LOCATION</small>
-                  <h4>Thrissur, Kerala</h4>
-                </div>
-              </div>
-
-              <div class="about-info reveal">
-                <i class="fa-solid fa-code"></i>
-                <div>
-                  <small>SPECIALIZATION</small>
-                  <h4>Python & Django</h4>
-                </div>
-              </div>
-
-              <div class="about-info reveal">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <div>
-                  <small>EDUCATION</small>
-                  <h4>Diploma in Computer Engineering</h4>
-                </div>
-              </div>
-
-              <div class="about-info reveal">
-                <i class="fa-solid fa-bullseye"></i>
-                <div>
-                  <small>CAREER GOAL</small>
-                  <h4>Python Developer</h4>
-                </div>
-              </div>
-
-            </div>
-
-            <div class="facts">
-
-              <div class="fact">
-                <strong>03</strong>
-                <small>Experiences</small>
-              </div>
-
-              <div class="fact">
-                <strong>04</strong>
-                <small>Projects</small>
-              </div>
-
-              <div class="fact">
-                <strong>∞</strong>
-                <small>Ideas to Build</small>
-              </div>
-            </div>  
-              <!-- ABOUT QUOTE -->
-            <div class="about-quote-horizontal reveal">
-
-                <span class="quote-mark">“</span>
-
-                <div class="quote-text">
-                  <p>Curious by nature. Developer by direction.</p>
-                  <h4>Always learning, building and improving.</h4>
-                </div>
-
-                <span class="quote-mark">”</span>
-
-
-            </div>
-
-          </div>
-        </div>
-      </div>
     </section>
 
-    <!-- SKILLS -->
 
-    <section id="skills">
-      <div class="wrap">
 
-        <div class="section-head reveal">
-          <div>
-            <div class="section-no">02 / TOOLKIT</div>
-            <h2>Skills & tools.</h2>
-          </div>
+    <!-- TECHNOLOGY TICKER -->
+<section class="ticker" aria-label="Technologies">
 
-          <p class="section-intro">
-            Technologies I use and continue to strengthen
-            through practice and project work.
-          </p>
+  <div class="ticker-track">
+
+    <div class="ticker-content">
+      <span>PYTHON</span>
+      <i>✦</i>
+      <span>DJANGO</span>
+      <i>✦</i>
+      <span>DJANGO REST FRAMEWORK</span>
+      <i>✦</i>
+      <span>REST API DEVELOPMENT</span>
+      <i>✦</i>
+      <span>MYSQL</span>
+      <i>✦</i>
+      <span>HTML5 & CSS3</span>
+      <i>✦</i>
+      <span>JAVASCRIPT</span>
+      <i>✦</i>
+      <span>BOOTSTRAP</span>
+      <i>✦</i>
+      <span>REACT.JS</span>
+      <i>✦</i>
+      <span>TAILWIND CSS</span>
+      <i>✦</i>
+      <span>GIT & GITHUB</span>
+      <i>✦</i>
+      <span>POSTMAN</span>
+      <i>✦</i>
+      <span>PROBLEM SOLVING</span>
+      <i>✦</i>
+    </div>
+
+    <div class="ticker-content" aria-hidden="true">
+      <span>PYTHON</span>
+      <i>✦</i>
+      <span>DJANGO</span>
+      <i>✦</i>
+      <span>DJANGO REST FRAMEWORK</span>
+      <i>✦</i>
+      <span>REST API DEVELOPMENT</span>
+      <i>✦</i>
+      <span>MYSQL</span>
+      <i>✦</i>
+      <span>HTML5 & CSS3</span>
+      <i>✦</i>
+      <span>JAVASCRIPT</span>
+      <i>✦</i>
+      <span>BOOTSTRAP</span>
+      <i>✦</i>
+      <span>REACT.JS</span>
+      <i>✦</i>
+      <span>TAILWIND CSS</span>
+      <i>✦</i>
+      <span>GIT & GITHUB</span>
+      <i>✦</i>
+      <span>POSTMAN</span>
+      <i>✦</i>
+      <span>PROBLEM SOLVING</span>
+      <i>✦</i>
+    </div>
+
+  </div>
+
+</section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section section-pad" id="about">
+
+      <div class="section-shell">
+
+        <div class="about-heading reveal">
+          <p class="section-label">01 / ABOUT ME</p>
+          <h2>A little about <em>my journey.</em></h2>
         </div>
 
-        <div class="skills-grid">
+        <div class="about-new-grid">
 
-          <article class="skill reveal">
-            <div class="skill-icon">
-              <i class="fa-brands fa-python"></i>
+          <!-- LEFT: IMAGE -->
+          <div class="about-image-area reveal">
+
+            <div class="about-image-frame">
+              <img src="profile1.jpg" alt="Thushara VS">
             </div>
-            <div class="skill-content">
-              <h3>Backend Development</h3>
-              <div class="skill-tags">
+
+            <div class="about-image-label">
+              <span class="about-status-dot"></span>
+              <span>PYTHON FULL STACK DEVELOPER</span>
+            </div>
+
+
+          </div>
+
+
+          <!-- RIGHT: SUMMARY + FACTS -->
+          <div class="about-details">
+
+            <div class="about-summary reveal">
+
+              <span class="about-mini-label">WHO I AM</span>
+
+              <h3>
+                Curious by nature.<br>
+                <em>Developer by direction.</em>
+              </h3>
+
+              <p>
+                I'm a Diploma in Computer Engineering graduate and
+                Python Full Stack Development learner with hands-on
+                project and internship experience.
+              </p>
+
+              <p>
+                My primary focus is Python, Django and Django REST
+                Framework. I'm also learning React.js and improving
+                my frontend skills to build complete, user-friendly
+                web applications.
+              </p>
+
+              <a href="#contact" class="about-contact-link">
+                LET'S CONNECT <span>↗</span>
+              </a>
+
+            </div>
+
+
+            <!-- QUICK FACTS -->
+            <div class="about-facts reveal">
+
+              <div class="about-facts-heading">
+                <span>QUICK FACTS</span>
+              </div>
+
+              <div class="about-facts-grid">
+
+                <div class="about-fact">
+                  <strong>03</strong>
+                  <span>EXPERIENCES</span>
+                </div>
+
+                <div class="about-fact">
+                  <strong>04</strong>
+                  <span>PROJECTS</span>
+                </div>
+
+                <div class="about-fact">
+                  <strong>∞</strong>
+                  <span>IDEAS TO BUILD</span>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- TOOLKIT - CONTENT PRESERVED -->
+    <section class="skills-section section-pad" id="skills">
+
+      <div class="section-shell">
+
+        <div class="section-heading reveal">
+
+          <p class="section-label">02 / TOOLKIT</p>
+
+          <h2>
+            Tools I use to<br>
+            <em>make things work.</em>
+          </h2>
+
+        </div>
+
+
+        <div class="skills-layout">
+
+          <div class="skills-intro reveal">
+
+            <p class="section-label">02 / TOOLKIT</p>
+
+
+            <h3>My developer<br>toolkit.</h3>
+
+            <p>
+              A growing set of technologies I use to design,
+              develop, test and improve web applications.
+            </p>
+
+          </div>
+
+
+          <div class="skill-groups">
+
+            <!-- BACKEND -->
+            <article class="skill-group reveal">
+
+              <div class="skill-group-head">
+                <span>01</span>
+                <h3>Backend</h3>
+
+              </div>
+
+              <div class="skill-list">
                 <span>Python</span>
                 <span>Django</span>
-                <span>DRF</span>
+                <span>Django REST Framework</span>
                 <span>REST APIs</span>
+                <span>Django ORM</span>
               </div>
-            </div>
-          </article>
 
-          <article class="skill reveal">
-            <div class="skill-icon">
-              <i class="fa-solid fa-laptop-code"></i>
-            </div>
-            <div class="skill-content">
-              <h3>Frontend Development</h3>
-              <div class="skill-tags">
+            </article>
+
+
+            <!-- FRONTEND -->
+            <article class="skill-group reveal">
+
+              <div class="skill-group-head">
+                <span>02</span>
+                <h3>Frontend</h3>
+
+              </div>
+
+              <div class="skill-list">
                 <span>HTML5</span>
                 <span>CSS3</span>
                 <span>JavaScript</span>
@@ -327,466 +393,618 @@
                 <span>React.js</span>
                 <span>Tailwind CSS</span>
               </div>
-            </div>
-          </article>
 
-          <article class="skill reveal">
-            <div class="skill-icon">
-              <i class="fa-solid fa-database"></i>
-            </div>
-            <div class="skill-content">
-              <h3>Database</h3>
-              <div class="skill-tags">
+            </article>
+
+
+            <!-- DATABASE & TOOLS -->
+            <article class="skill-group reveal">
+
+              <div class="skill-group-head">
+                <span>03</span>
+                <h3>Database & Tools</h3>
+
+              </div>
+
+              <div class="skill-list">
                 <span>MySQL</span>
                 <span>SQLite</span>
-                <span>SQL</span>
-                <span>Django ORM</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="skill reveal">
-            <div class="skill-icon">
-              <i class="fa-solid fa-screwdriver-wrench"></i>
-            </div>
-            <div class="skill-content">
-              <h3>Tools & Workflow</h3>
-              <div class="skill-tags">
-                <span>Git</span>
-                <span>GitHub</span>
+                <span>Git & GitHub</span>
                 <span>VS Code</span>
                 <span>Postman</span>
                 <span>API Testing</span>
-                <span>Debugging</span>
               </div>
-            </div>
-          </article>
 
-          <article class="skill reveal">
-            <div class="skill-icon">
-              <i class="fa-solid fa-people-group"></i>
-            </div>
-            <div class="skill-content">
-              <h3>Soft Skills</h3>
-              <div class="skill-tags">
+            </article>
+
+
+            <!-- SOFT SKILLS -->
+            <article class="skill-group reveal">
+
+              <div class="skill-group-head">
+                <span>04</span>
+                <h3>Soft Skills</h3>
+
+              </div>
+
+              <div class="skill-list">
                 <span>Problem-Solving</span>
                 <span>Teamwork</span>
                 <span>Adaptability</span>
                 <span>Time Management</span>
               </div>
-            </div>
-          </article>
 
-          <article class="skill reveal">
-            <div class="skill-icon">
-              <i class="fa-solid fa-layer-group"></i>
-            </div>
-            <div class="skill-content">
-              <h3>Core Concepts</h3>
-              <div class="skill-tags">
+            </article>
+
+
+            <!-- CORE CONCEPTS -->
+            <article class="skill-group reveal">
+
+              <div class="skill-group-head">
+                <span>05</span>
+                <h3>Core Concepts</h3>
+
+              </div>
+
+              <div class="skill-list">
                 <span>CRUD Operations</span>
                 <span>Token Authentication</span>
                 <span>Role-based Permissions</span>
                 <span>Database Operations</span>
               </div>
-            </div>
-          </article>
+
+            </article>
+
+          </div>
 
         </div>
 
       </div>
+
     </section>
 
-    <!-- EXPERIENCE & TRAINING -->
 
-    <section id="experience">
-      <div class="wrap">
+    <!-- EXPERIENCE -->
+    <section class="section-shell section-pad" id="experience">
 
-        <div class="section-head reveal">
+      <div class="section-heading reveal">
+
+        <p class="section-label">03 / EXPERIENCE</p>
+        <h2>
+          Learning through<br>
+          <em>real-world work.</em>
+        </h2>
+
+      </div>
+
+
+      <div class="experience-list">
+
+
+        <!-- EXPERIENCE 01 -->
+        <article class="experience-card reveal">
+
+          <div class="exp-date">MAY — JUN 2025</div>
+
+          <div class="exp-main">
+
+            <p class="exp-type">INTERNSHIP / 01</p>
+
+            <h3>Python Full Stack Developer Intern</h3>
+
+            <h4>
+              Grapesgenix Technical Solutions Pvt. Ltd.
+            </h4>
+
+            <p>
+              Worked on an Online Assignment Submission System
+              using Python and Django, with frontend integration
+              and database operations.
+            </p>
+
+            <div class="tag-row">
+              <span>Python</span>
+              <span>Django</span>
+              <span>HTML / CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- EXPERIENCE 02 -->
+        <article class="experience-card reveal">
+
+          <div class="exp-date">MAY — JUN 2024</div>
+
+          <div class="exp-main">
+
+            <p class="exp-type">INTERNSHIP / 02</p>
+
+            <h3>Web Developer Intern</h3>
+
+            <h4>Star Innovations</h4>
+
+            <p>
+              Built foundational web development skills and
+              practised creating structured web pages using
+              HTML and CSS.
+            </p>
+
+            <div class="tag-row">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>Responsive Layouts</span>
+            </div>
+
+          </div>
+
+        </article>
+
+
+        <!-- EXPERIENCE 03 -->
+        <article class="experience-card education-card reveal">
+
+          <div class="exp-date">JUN 2026 — PRESENT</div>
+
+          <div class="exp-main">
+
+            <p class="exp-type">LEARNING / 03</p>
+
+            <h3>Python Full Stack Development</h3>
+
+            <h4>Luminar Technolab</h4>
+
+            <p>
+              Six-month course focused on Python, Django, React,
+              HTML, CSS, JavaScript and SQL.
+            </p>
+
+            <div class="tag-row">
+              <span>Python</span>
+              <span>Django</span>
+              <span>React</span>
+              <span>SQL</span>
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- SELECTED WORK -->
+    <section class="projects-section section-pad" id="projects">
+
+      <div class="section-shell">
+
+        <div class="projects-heading reveal">
+
           <div>
-            <div class="section-no">03 / EXPERIENCE</div>
-            <h2>Experience &<br>Training.</h2>
+            <p class="section-label">04 / SELECTED WORK</p>
+
+
+            <h2>
+              Ideas turned into<br>
+              <em>working projects.</em>
+            </h2>
           </div>
 
-          <p class="section-intro">
-            Training and internship experiences that helped
-            me connect concepts with real development work.
+          <p>
+            A selection of projects that reflect my learning,
+            problem-solving and development journey.
           </p>
-        </div>
-
-        <div class="timeline">
-
-          <article class="timeline-item reveal">
-            <div class="date">JUN 2026 — PRESENT</div>
-            <div>
-              <h3>Python Full Stack Development Training</h3>
-              <h4>Luminar Technolab</h4>
-              <p>
-                Six-month training focused on Python, Django,
-                Django REST Framework, React, HTML, CSS,
-                JavaScript and SQL, with practical exercises
-                and project development.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item reveal">
-            <div class="date">MAY 2025 — JUN 2025</div>
-            <div>
-              <h3>Python Full Stack Developer Intern</h3>
-              <h4>Grapesgenix Technical Solutions Pvt. Ltd.</h4>
-              <p>
-                Worked on an Online Assignment Submission System
-                using Python and Django, contributing to backend
-                functionality, database operations and web
-                application features.
-              </p>
-            </div>
-          </article>
-
-          <article class="timeline-item reveal">
-            <div class="date">MAY 2024 — JUN 2024</div>
-            <div>
-              <h3>Web Developer Intern</h3>
-              <h4>Star Innovations</h4>
-              <p>
-                Gained introductory practical experience creating
-                web pages and working with HTML and CSS fundamentals.
-              </p>
-            </div>
-          </article>
 
         </div>
+
+
+        <div class="project-grid">
+
+
+          <!-- PROJECT 01 -->
+          <article class="project-card project-featured reveal">
+
+            <div class="project-visual visual-one">
+
+              <span class="visual-label">01 / BACKEND</span>
+
+              <div class="mini-window">
+
+                <div class="window-bar">
+                  <i></i><i></i><i></i>
+                  <span>codepilot.app</span>
+                </div>
+
+                <div class="window-content">
+                  <div class="window-sidebar"></div>
+                  <div class="window-lines">
+                    <b></b><i></i><i></i><i></i><strong></strong>
+                  </div>
+                </div>
+
+              </div>
+
+              <span class="visual-symbol">&lt;/&gt;</span>
+
+            </div>
+
+
+            <div class="project-info">
+
+              <div>
+                <p>DEVELOPER TOOL</p>
+                <h3>CodePilot</h3>
+              </div>
+
+              <span class="project-number">01</span>
+
+              <p class="project-desc">
+                A developer-focused project built to explore
+                practical application features and workflows.
+              </p>
+
+              <div class="project-bottom">
+                <span>PROJECT / 2026</span>
+
+                <a href="https://github.com/thusharashaju21-droid/Code_Pilot" target="_blank" rel="noopener noreferrer"
+                  class="project-github">
+                  VIEW GITHUB <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 02 -->
+          <article class="project-card reveal">
+
+            <div class="project-visual visual-two">
+
+              <span class="visual-label">02 / BACKEND</span>
+
+              <div class="visual-card-stack">
+
+                <div class="stack-card stack-back"></div>
+
+                <div class="stack-card stack-front">
+                  <span>LEARN</span>
+                  <b>Grow your<br>knowledge.</b>
+                  <i>COURSE MODULES →</i>
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="project-info">
+
+              <div>
+                <p>LEARNING PLATFORM</p>
+                <h3>Learning LMS</h3>
+              </div>
+
+              <span class="project-number">02</span>
+
+              <p class="project-desc">
+                A learning management system with course,
+                module, lesson and enrollment workflows.
+              </p>
+
+              <div class="project-bottom">
+
+                <span>DJANGO · DRF</span>
+
+                <a href="https://github.com/thusharashaju21-droid/learning_lms" target="_blank"
+                  rel="noopener noreferrer" class="project-github">
+                  VIEW GITHUB <i class="fa-brands fa-github"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 03 -->
+          <article class="project-card reveal">
+
+            <div class="project-visual visual-three">
+
+              <span class="visual-label">03 / BACKEND</span>
+
+              <div class="finance-ui">
+
+                <small>MONTHLY OVERVIEW</small>
+                <strong>₹ 24,850</strong>
+
+                <div class="chart-bars">
+                  <i></i><i></i><i></i><i></i>
+                  <i></i><i></i><i></i><i></i>
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="project-info">
+
+              <div>
+                <p>EXPENSE TRACKER</p>
+                <h3>Spending Wise</h3>
+              </div>
+
+              <span class="project-number">03</span>
+
+              <p class="project-desc">
+                An expense-tracking project designed to organise
+                spending and present useful summaries.
+              </p>
+
+              <div class="project-bottom">
+
+                <span>WEB APPLICATION</span>
+
+                <a href="https://github.com/thusharashaju21-droid/spendingexpenses" target="_blank"
+                  rel="noopener noreferrer" class="project-github">
+                  VIEW GITHUB <i class="fa-brands fa-github"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 04 -->
+          <article class="project-card reveal">
+
+            <div class="project-visual visual-four">
+
+              <span class="visual-label">04 / BACKEND</span>
+
+              <div class="meal-plate">
+                <span>MEAL<br>MATE</span>
+                <i>✳</i>
+              </div>
+
+            </div>
+
+
+            <div class="project-info">
+
+              <div>
+                <p>FOOD & MEALS</p>
+                <h3>MealMate</h3>
+              </div>
+
+              <span class="project-number">04</span>
+
+              <p class="project-desc">
+                A food-related application concept focused on
+                a simple and approachable user experience.
+              </p>
+
+              <div class="project-bottom">
+
+                <span>WEB APPLICATION</span>
+
+                <a href="https://github.com/thusharashaju21-droid?tab=repositories" target="_blank"
+                  rel="noopener noreferrer" class="project-github">
+                  VIEW GITHUB <i class="fa-brands fa-github"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+          <!-- PROJECT 05 -->
+          <article class="project-card reveal">
+
+            <div class="project-visual visual-five">
+
+              <span class="visual-label">05 / BACKEND</span>
+
+              <div class="care-mark">+</div>
+
+              <div class="care-caption">
+                CARE<br>CONNECT
+              </div>
+
+            </div>
+
+
+            <div class="project-info">
+
+              <div>
+                <p>CARE PLATFORM</p>
+                <h3>Care Connect</h3>
+              </div>
+
+              <span class="project-number">05</span>
+
+              <p class="project-desc">
+                A project exploring a connected, accessible
+                experience for care-related services.
+              </p>
+
+              <div class="project-bottom">
+
+                <span>WEB APPLICATION</span>
+
+                <a href="https://github.com/thusharashaju21-droid/care_connect" target="_blank"
+                  rel="noopener noreferrer" class="project-github">
+                  VIEW GITHUB <i class="fa-brands fa-github"></i>
+                </a>
+
+              </div>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
       </div>
+
     </section>
 
-    <!-- PROJECTS -->
-
-```html
-<!-- PROJECTS -->
-
-<section id="projects">
-  <div class="wrap">
-
-    <div class="section-head reveal">
-      <div>
-        <div class="section-no">04 / SELECTED WORK</div>
-        <h2>Projects in focus.</h2>
-      </div>
-
-      <p class="section-intro">
-        A selection of backend-focused projects built to practise
-        API design, authentication and database operations.
-      </p>
-    </div>
-
-    <div class="project-grid">
-
-      <!-- PROJECT 01 -->
-      <article class="project reveal">
-        <div>
-          <div class="project-top">
-            <span class="project-tag">01 / STUDENT PLATFORM</span>
-            <span class="project-icon">
-              <i class="fa-solid fa-graduation-cap"></i>
-            </span>
-          </div>
-
-          <h3>CodePilot</h3>
-
-          <p>
-            A Student Management and Evaluation API with
-            role-based access for admins and students,
-            student profiles and assessment workflows.
-          </p>
-
-          <div class="stack">
-            <span>Python</span>
-            <span>Django</span>
-            <span>DRF</span>
-            <span>MySQL</span>
-            <span>JWT</span>
-          </div>
-        </div>
-
-        <a class="project-link" href="https://github.com/thusharashaju21-droid/Code_Pilot"
-          target="_blank" rel="noopener noreferrer">
-          VIEW ON GITHUB
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-      </article>
-
-      <!-- PROJECT 02 -->
-      <article class="project reveal">
-        <div>
-          <div class="project-top">
-            <span class="project-tag">02 / FINANCE API</span>
-            <span class="project-icon">
-              <i class="fa-solid fa-wallet"></i>
-            </span>
-          </div>
-
-          <h3>Spending Expense</h3>
-
-          <p>
-            An expense management REST API that supports
-            authenticated users to create, view, update
-            and delete their own expense records.
-          </p>
-
-          <div class="stack">
-            <span>Python</span>
-            <span>Django</span>
-            <span>DRF</span>
-            <span>Auth</span>
-            <span>CRUD</span>
-          </div>
-        </div>
-
-        <a class="project-link" href="https://github.com/thusharashaju21-droid/spendingexpenses"
-          target="_blank" rel="noopener noreferrer">
-          VIEW ON GITHUB
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-      </article>
-
-      <!-- PROJECT 03 -->
-      <article class="project reveal">
-        <div>
-          <div class="project-top">
-            <span class="project-tag">03 / LEARNING PLATFORM</span>
-            <span class="project-icon">
-              <i class="fa-solid fa-book-open"></i>
-            </span>
-          </div>
-
-          <h3>Learning LMS</h3>
-
-          <p>
-            A Learning Management System backend with trainer
-            and student accounts, course and lesson management,
-            and enrollment functionality.
-          </p>
-
-          <div class="stack">
-            <span>Python</span>
-            <span>Django</span>
-            <span>DRF</span>
-            <span>Token Auth</span>
-            <span>SQLite</span>
-          </div>
-        </div>
-
-        <a class="project-link" href="https://github.com/thusharashaju21-droid/learning_lms"
-          target="_blank" rel="noopener noreferrer">
-          VIEW ON GITHUB
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-      </article>
-
-      <!-- PROJECT 04 -->
-      <article class="project reveal">
-        <div>
-          <div class="project-top">
-            <span class="project-tag">04 / HEALTHCARE API</span>
-            <span class="project-icon">
-              <i class="fa-solid fa-user-doctor"></i>
-            </span>
-          </div>
-
-          <h3>Care Connect</h3>
-
-          <p>
-            A Doctor Appointment Booking API with doctor management,
-            appointment scheduling, date validation and time-slot
-            handling for organized booking.
-          </p>
-
-          <div class="stack">
-            <span>Python</span>
-            <span>Django</span>
-            <span>DRF</span>
-            <span>SQLite</span>
-            <span>REST API</span>
-          </div>
-        </div>
-
-        <a class="project-link" href="https://github.com/thusharashaju21-droid/care_connect"
-          target="_blank" rel="noopener noreferrer">
-          VIEW ON GITHUB
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-      </article>
-
-      <!-- PROJECT 05 -->
-      <article class="project reveal">
-        <div>
-          <div class="project-top">
-            <span class="project-tag">05 / NUTRITION API</span>
-            <span class="project-icon">
-              <i class="fa-solid fa-utensils"></i>
-            </span>
-          </div>
-
-          <h3>MealMate</h3>
-
-          <p>
-            A Nutrition and Meal Tracking API for managing
-            meal entries and nutrition details with
-            authenticated CRUD operations.
-          </p>
-
-          <div class="stack">
-            <span>Python</span>
-            <span>Django</span>
-            <span>DRF</span>
-            <span>REST API</span>
-            <span>CRUD</span>
-          </div>
-        </div>
-
-        <a class="project-link" href="https://github.com/thusharashaju21-droid"
-          target="_blank" rel="noopener noreferrer">
-          VIEW GITHUB PROFILE
-          <i class="fa-solid fa-arrow-up-right-from-square"></i>
-        </a>
-      </article>
-
-    </div>
-  </div>
-</section>
-```
 
     <!-- EDUCATION -->
+    <section class="education-section section-pad" id="education">
 
-    <!-- EDUCATION SECTION -->
-    <section id="education">
-      <div class="wrap">
+      <div class="section-shell">
 
-        <div class="section-head reveal">
-          <div>
-            <div class="section-no">05 / EDUCATION</div>
-            <h2>Learning is<br>the foundation.</h2>
-          </div>
-
-          <p class="section-intro education-intro">
-            My academic background.
-          </p>
+        <div class="education-header reveal">
+          <p class="section-label">05 / EDUCATION</p>
+          <h2>
+            My academic<br>
+            <em>background.</em>
+          </h2>
         </div>
 
-        <div class="edu-card reveal">
+        <div class="education-content reveal">
 
-          <div class="edu-glow"></div>
+          <div class="education-left">
+            <span class="education-period">2023 — 2026</span>
+            <span class="education-status">
+              <i></i> COMPLETED
+            </span>
+          </div>
 
-          <div class="edu">
+          <div class="education-right">
 
-            <!-- LEFT CONTENT -->
-            <div class="edu-main">
+            <span class="education-type">DIPLOMA / COMPUTER ENGINEERING</span>
 
-              <div class="edu-icon">
-                <i class="fa-solid fa-graduation-cap"></i>
-              </div>
+            <h3>Diploma in <em>Computer Engineering.</em></h3>
 
-              <div class="edu-content">
-                <span class="edu-label">ACADEMIC QUALIFICATION</span>
+            <p class="education-college">
+              <i class="fa-solid fa-graduation-cap"></i>
+              Nirmala Institute Technology,Chalakudy
+            </p>
 
-                <h3>Diploma in Computer Engineering</h3>
+            <div class="education-bottom">
+              <span>ACADEMIC QUALIFICATION</span>
 
-                <p class="edu-college">
-                  Nirmala Institute of Technology, Chalakudy
-                </p>
-
-                <p class="edu-subject">
-                  <i class="fa-solid fa-book-open"></i>
-                  Computer Science
-                </p>
-              </div>
-
-            </div>
-
-            <!-- RIGHT INFO CARDS -->
-            <div class="edu-details">
-
-              <div class="edu-detail">
-                <i class="fa-regular fa-calendar-days"></i>
-                <span>Duration</span>
-                <strong>2023 – 2026</strong>
-              </div>
-
-              <div class="edu-detail">
-                <i class="fa-solid fa-award"></i>
-                <span>Grade</span>
+              <div class="education-grade">
+                <small>GRADE</small>
                 <strong>7.5</strong>
               </div>
-
             </div>
 
           </div>
 
-          <div class="edu-bottom-line"></div>
+        </div>
 
+        <div class="education-footer">
+          <span>LEARN</span>
+          <b>✳</b>
+          <span>BUILD</span>
+          <b>✳</b>
+          <span>GROW</span>
         </div>
 
       </div>
+
     </section>
 
     <!-- CONTACT -->
+    <section class="contact-section section-pad" id="contact">
 
-    <section class="contact" id="contact">
-      <div class="wrap">
+      <div class="section-shell">
 
-        <div class="section-no">06 / CONTACT</div>
+        <div class="contact-heading reveal">
+          <span class="contact-label">06 / GET IN TOUCH</span>
+          <h2>
+            Have an idea?<br>
+            <em>Let's make it happen.</em>
+          </h2>
+        </div>
 
-        <h2 class="reveal">
-          Let's build<br>
-          something meaningful.
-        </h2>
+        <div class="contact-content reveal">
 
-        <p class="section-intro">
-          Open to Python / Django developer opportunities,
-          internships and collaborations.
-        </p>
+          <div class="contact-left">
+            <span class="contact-small">AVAILABLE FOR OPPORTUNITIES</span>
 
-        <div class="contact-row">
+            <p>
+              Looking for a Python / Django developer?
+              Let's connect and create something meaningful together.
+            </p>
 
-          <a class="contact-mail" href="mailto:thusharashaju21@gmail.com">
-            thusharashaju21@gmail.com ↗
-          </a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=thusharashaju21@gmail.com" target="_blank"
+              class="contact-email">
 
-          <div class="socials">
+              <span>thusharashaju21@gmail.com</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            </a>
+          </div>
+
+          <div class="contact-right">
+
+            <span class="contact-small">FIND ME ONLINE</span>
 
             <a href="https://github.com/thusharashaju21-droid" target="_blank" rel="noopener noreferrer"
-              aria-label="GitHub">
+              class="contact-social">
+              <span>GitHub</span>
               <i class="fa-brands fa-github"></i>
+              <b>↗</b>
             </a>
 
             <a href="https://www.linkedin.com/in/thushara-vs-/" target="_blank" rel="noopener noreferrer"
-              aria-label="LinkedIn">
+              class="contact-social">
+              <span>LinkedIn</span>
               <i class="fa-brands fa-linkedin-in"></i>
+              <b>↗</b>
             </a>
 
             <a href="https://www.instagram.com/thushara.shaju/" target="_blank" rel="noopener noreferrer"
-              aria-label="Instagram">
+              class="contact-social">
+              <span>Instagram</span>
               <i class="fa-brands fa-instagram"></i>
+              <b>↗</b>
             </a>
 
           </div>
+
         </div>
+
       </div>
+
     </section>
+
 
   </main>
 
+
+
   <!-- FOOTER -->
+  <footer class="site-footer">
 
-  <footer class="wrap">
     <span>© 2026 THUSHARA VS</span>
-    <span>DESIGNED & BUILT WITH PURPOSE</span>
-    <a href="#home">BACK TO TOP ↑</a>
+
+    <span class="footer-message">DESIGNED & BUILT WITH PURPOSE</span>
+
+    <a href="#home" class="back-top">
+      BACK TO TOP <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
   </footer>
-
   <script src="script.js"></script>
-
 
 </body>
 
